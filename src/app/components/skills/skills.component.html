@@ -66,21 +66,6 @@
               <span class="skill-category">{{ skill.category }}</span>
             </div>
           </div>
-
-          <div class="skill-body">
-            <div class="proficiency-section">
-              <span class="proficiency-label">Proficiency:</span>
-              <div class="proficiency-bar">
-                <div 
-                  class="proficiency-fill"
-                  [style.width]="getProficiencyWidth(skill.proficiency) + '%'"
-                  [attr.data-level]="skill.proficiency"
-                  [attr.data-proficiency]="skill.proficiency">
-                </div>
-              </div>
-              <span class="proficiency-text">{{ skill.proficiency }}</span>
-            </div>
-          </div>
         </div>
       </div>
 

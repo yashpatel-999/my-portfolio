@@ -24,10 +24,10 @@ export class ProjectsComponent {
   
   filteredProjects = computed(() => {
     if (this.selectedCategory() === 'All') {
-      return this.projects.sort((a, b) => {
+      return [...this.projects].sort((a, b) => {
         if (a.featured && !b.featured) return -1;
         if (!a.featured && b.featured) return 1;
-        return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
+        return 0;
       });
     }
     return this.projects
@@ -35,7 +35,7 @@ export class ProjectsComponent {
       .sort((a, b) => {
         if (a.featured && !b.featured) return -1;
         if (!a.featured && b.featured) return 1;
-        return new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime();
+        return 0;
       });
   });
 
@@ -66,14 +66,6 @@ export class ProjectsComponent {
   getUniqueTechnologiesCount(): number {
     const allTechs = this.projects.flatMap(project => project.techStack);
     return new Set(allTechs).size;
-  }
-
-  formatDate(dateString: string): string {
-    const date = new Date(dateString);
-    return date.toLocaleDateString('en-US', { 
-      year: 'numeric', 
-      month: 'long' 
-    });
   }
 
   trackByProjectId(index: number, project: Project): string {

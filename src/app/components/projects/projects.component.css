@@ -276,16 +276,6 @@
   opacity: 0.9;
 }
 
-/* Project Meta */
-.project-meta {
-  margin-bottom: 1.5rem;
-}
-
-.project-date {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
-}
-
 /* Project Links */
 .project-links {
   display: flex;

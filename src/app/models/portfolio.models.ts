@@ -2,7 +2,6 @@ export interface Skill {
   id: string;
   name: string;
   category: 'Frontend' | 'Backend' | 'Database' | 'Language' | 'Tools';
-  proficiency: 'Beginner' | 'Intermediate' | 'Advanced' | 'Expert';
   icon?: string; // Optional icon class or path
   color?: string; // Optional color for the badge
 }
@@ -19,7 +18,6 @@ export interface Project {
   liveUrl?: string;
   imageUrl?: string;
   featured?: boolean;
-  createdAt: string; // ISO date string
 }
 
 export interface ContactInfo {

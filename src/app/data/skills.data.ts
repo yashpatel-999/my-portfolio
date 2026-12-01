@@ -6,7 +6,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'react',
     name: 'React',
     category: 'Frontend',
-    proficiency: 'Intermediate',
     color: '#333333',
     icon: 'fab fa-react'
   },
@@ -14,7 +13,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'angular',
     name: 'Angular',
     category: 'Frontend',
-    proficiency: 'Advanced',
     color: '#000000',
     icon: 'fab fa-angular'
   },
@@ -22,7 +20,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'html',
     name: 'HTML5',
     category: 'Frontend',
-    proficiency: 'Expert',
     color: '#333333',
     icon: 'fab fa-html5'
   },
@@ -30,7 +27,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'css',
     name: 'CSS3',
     category: 'Frontend',
-    proficiency: 'Expert',
     color: '#333333',
     icon: 'fab fa-css3-alt'
   },
@@ -38,7 +34,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'javascript',
     name: 'JavaScript',
     category: 'Language',
-    proficiency: 'Advanced',
     color: '#555555',
     icon: 'fab fa-js-square'
   },
@@ -46,7 +41,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'typescript',
     name: 'TypeScript',
     category: 'Language',
-    proficiency: 'Intermediate',
     color: '#555555',
     icon: 'fas fa-code'
   },
@@ -56,7 +50,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'python',
     name: 'Python',
     category: 'Language',
-    proficiency: 'Intermediate',
     color: '#777777',
     icon: 'fab fa-python'
   },
@@ -64,7 +57,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'c',
     name: 'C',
     category: 'Language',
-    proficiency: 'Intermediate',
     color: '#666666',
     icon: 'fas fa-terminal'
   },
@@ -72,7 +64,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'cpp',
     name: 'C++',
     category: 'Language',
-    proficiency: 'Intermediate',
     color: '#666666',
     icon: 'fas fa-microchip'
   },
@@ -80,17 +71,8 @@ export const SKILLS_DATA: Skill[] = [
     id: 'rust',
     name: 'Rust',
     category: 'Backend',
-    proficiency: 'Advanced',
     color: '#000000',
     icon: 'fas fa-cog'
-  },
-  {
-    id: 'java',
-    name: 'Java',
-    category: 'Language',
-    proficiency: 'Intermediate',
-    color: '#444444',
-    icon: 'fab fa-java'
   },
   
   // Database
@@ -98,7 +80,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'postgresql',
     name: 'PostgreSQL',
     category: 'Database',
-    proficiency: 'Intermediate',
     color: '#666666',
     icon: 'fas fa-database'
   },
@@ -108,7 +89,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'node-js',
     name: 'Node.js',
     category: 'Backend',
-    proficiency: 'Beginner',
     color: '#888888',
     icon: 'fab fa-node-js'
   },
@@ -116,7 +96,6 @@ export const SKILLS_DATA: Skill[] = [
     id: 'docker',
     name: 'Docker',
     category: 'Tools',
-    proficiency: 'Beginner',
     color: '#888888',
     icon: 'fab fa-docker'
   },
@@ -124,8 +103,14 @@ export const SKILLS_DATA: Skill[] = [
     id: 'mongodb',
     name: 'MongoDB',
     category: 'Database',
-    proficiency: 'Beginner',
     color: '#999999',
     icon: 'fas fa-leaf'
+  },
+  {
+    id:'redis',
+    name: 'Redis',
+    category: 'Database',
+    color: '#999999',
+    icon: 'fas fa-database'
   }
 ];

@@ -17,30 +17,6 @@ export interface LearningItem {
 }
 
 export const FUTURE_PROJECTS: FutureProject[] = [
-  {
-    id: 'task-management-app',
-    title: 'Advanced Task Manager',
-    description: 'Full-stack task management application with team collaboration features',
-    icon: 'fas fa-tasks',
-    techStack: ['Angular', 'Node.js', 'PostgreSQL'],
-    status: 'in-development'
-  },
-  {
-    id: 'api-gateway',
-    title: 'Rust API Gateway',
-    description: 'High-performance API gateway built with Rust for microservices',
-    icon: 'fas fa-server',
-    techStack: ['Rust', 'Docker', 'Redis'],
-    status: 'planned'
-  },
-  {
-    id: 'portfolio-v2',
-    title: 'Portfolio 2.0',
-    description: 'Enhanced portfolio with 3D elements and interactive features',
-    icon: 'fas fa-cube',
-    techStack: ['Angular', 'Three.js', 'TypeScript'],
-    status: 'research'
-  }
 ];
 
 export const LEARNING_ROADMAP: LearningItem[] = [
@@ -61,36 +37,12 @@ export const LEARNING_ROADMAP: LearningItem[] = [
     priority: 'high'
   },
   {
-    id: 'blockchain-dev',
-    name: 'Blockchain Development',
-    category: 'Web3',
-    icon: 'fas fa-link',
-    progress: 20,
-    priority: 'medium'
-  },
-  {
-    id: 'mobile-development',
-    name: 'Mobile Development',
-    category: 'Frontend',
-    icon: 'fas fa-mobile-alt',
-    progress: 45,
-    priority: 'medium'
-  },
-  {
     id: 'devops-automation',
     name: 'DevOps Automation',
     category: 'Infrastructure',
     icon: 'fas fa-cogs',
     progress: 75,
     priority: 'high'
-  },
-  {
-    id: 'cybersecurity',
-    name: 'Cybersecurity',
-    category: 'Security',
-    icon: 'fas fa-shield-alt',
-    progress: 25,
-    priority: 'medium'
   }
 ];
 
