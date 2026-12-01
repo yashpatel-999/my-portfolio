@@ -57,6 +57,18 @@ export const TECH_STACK_MAP: Record<string, TechStackItem> = {
     color: '#000000',
     category: 'Language'
   },
+  'Axum': {
+    name: 'Axum',
+    icon: 'fas fa-server',
+    color: '#666666',
+    category: 'Framework'
+  },
+  'SQLx': {
+    name: 'SQLx',
+    icon: 'fas fa-database',
+    color: '#666666',
+    category: 'Framework'
+  },
   'Python': {
     name: 'Python',
     icon: 'fab fa-python',
@@ -95,9 +107,21 @@ export const TECH_STACK_MAP: Record<string, TechStackItem> = {
     color: '#666666',
     category: 'Database'
   },
+  'SQLite': {
+    name: 'SQLite',
+    icon: 'fas fa-database',
+    color: '#666666',
+    category: 'Database'
+  },
   'MongoDB': {
     name: 'MongoDB',
     icon: 'fas fa-leaf',
+    color: '#999999',
+    category: 'Database'
+  },
+  'Redis': {
+    name: 'Redis',
+    icon: 'fas fa-database',
     color: '#999999',
     category: 'Database'
   },
@@ -107,6 +131,12 @@ export const TECH_STACK_MAP: Record<string, TechStackItem> = {
     name: 'Docker',
     icon: 'fab fa-docker',
     color: '#888888',
+    category: 'Tools'
+  },
+  'Azure': {
+    name: 'Azure',
+    icon: 'fas fa-cloud',
+    color: '#666666',
     category: 'Tools'
   },
   'Kubernetes': {
@@ -168,6 +198,12 @@ export const TECH_STACK_MAP: Record<string, TechStackItem> = {
   'gRPC': {
     name: 'gRPC',
     icon: 'fas fa-network-wired',
+    color: '#555555',
+    category: 'Framework'
+  },
+  'Protocol Buffers': {
+    name: 'Protocol Buffers',
+    icon: 'fas fa-exchange-alt',
     color: '#555555',
     category: 'Framework'
   }

@@ -27,6 +27,7 @@ export interface ContactInfo {
   twitter?: string;
   location?: string;
   resume?: string;
+  internshipCertificate?: string;
 }
 
 export interface PersonalInfo {

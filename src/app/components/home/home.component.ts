@@ -15,11 +15,11 @@ export class HomeComponent {
   personalInfo = PERSONAL_INFO;
   
   featuredTechnologies = [
-    getTechStackItem('Angular'),
-    getTechStackItem('React'),
-    getTechStackItem('TypeScript'),
     getTechStackItem('Rust'),
-    getTechStackItem('Python'),
+    getTechStackItem('Axum'),
+    getTechStackItem('SQLx'),
+    getTechStackItem('Angular'),
+    getTechStackItem('Redis'),
     getTechStackItem('PostgreSQL')
   ];
 

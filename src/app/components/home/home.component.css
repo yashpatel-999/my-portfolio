@@ -181,6 +181,33 @@
   line-height: 1.6;
 }
 
+.experience-preview-section .overview-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.experience-preview-section .overview-item .experience-meta {
+  color: var(--text-color);
+}
+
+.experience-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-top: 1.5rem;
+}
+
+.experience-actions .experience-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 240px;
+  min-height: 48px;
+  max-width: 100%;
+}
+
 /* Tech Preview Section */
 .tech-preview-section {
   padding: 5rem 0;

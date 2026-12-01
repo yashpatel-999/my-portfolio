@@ -117,7 +117,8 @@
 
 .details-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
   max-width: 1200px;
   margin: 0 auto;
@@ -125,6 +126,7 @@
 }
 
 .detail-card {
+  min-width: 0;
   background: var(--card-bg);
   padding: 1.5rem;
   border-radius: 12px;
@@ -133,7 +135,6 @@
   border: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
-  min-height: 300px;
 }
 
 .detail-card:hover {
@@ -167,7 +168,8 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 0.75rem;
 }
 
 /* Highlight List */
@@ -229,6 +231,24 @@
   margin: 0;
   font-size: 0.875rem;
   line-height: 1.5;
+}
+
+.experience-details .experience-company {
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.experience-certificate {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: var(--primary-color);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.experience-certificate:hover {
+  color: var(--accent-color);
 }
 
 /* Interests Grid */
@@ -403,7 +423,7 @@
 /* Responsive Design */
 @media (max-width: 1024px) {
   .details-grid {
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.25rem;
   }
 }
@@ -420,7 +440,6 @@
 
   .detail-card {
     padding: 1.25rem;
-    min-height: 280px;
   }
 
   .hero-grid {
@@ -444,6 +463,7 @@
 
   .details-grid {
     grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, minmax(0, 1fr));
   }
 
   .stats-grid {
